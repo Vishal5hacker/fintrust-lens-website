@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinTrust Lens | AI Transparency Dashboard</title>
+  <meta name="description" content="FinTrust Lens is a no-code AI transparency dashboard for banking customers." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">FL</div>
+      <div>
+        <strong>FinTrust Lens</strong>
+        <span>AI Transparency Dashboard</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#problem">Problem</a>
+      <a href="#dashboard">Prototype</a>
+      <a href="#features">Features</a>
+      <a href="#documents">Documents</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tag">Inclusive and Ethical Technology</p>
+        <h1>AI banking decisions made simple, fair, and understandable.</h1>
+        <p class="lead">A customer-facing no-code dashboard that explains loan, credit scoring, and fraud detection decisions in simple language.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#dashboard">View Prototype</a>
+          <a class="btn secondary" href="assets/one-page-pitch.pdf" target="_blank">Open One-Page Pitch</a>
+        </div>
+      </div>
+      <div class="summary-card">
+        <h2>Decision Receipt</h2>
+        <div class="status">Under Review</div>
+        <p>Your loan application needs further review because your existing EMI burden is high compared to monthly income.</p>
+        <div class="mini-grid">
+          <span>Positive: Good repayment history</span>
+          <span>Risk: High EMI burden</span>
+          <span>Next: Submit income proof</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section grid-2">
+      <div>
+        <p class="tag">Problem Statement</p>
+        <h2>Customers do not understand AI-based financial decisions.</h2>
+        <p>Banks increasingly use AI for loan approvals, fraud detection, and credit scoring. Customers often see only the final decision, not the reason behind it.</p>
+      </div>
+      <div class="card-list">
+        <div class="info-card"><strong>Core Problem</strong><p>Lack of transparency creates confusion, mistrust, and fear of unfair decisions.</p></div>
+        <div class="info-card"><strong>Market Gap</strong><p>Current banking apps rarely show factor-wise explanations, fairness notes, or human review options.</p></div>
+        <div class="info-card"><strong>Solution Meaning</strong><p>FinTrust Lens works like a clear “AI decision receipt” for customers.</p></div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="section-title">
+        <p class="tag">Interactive Prototype</p>
+        <h2>Customer Dashboard Preview</h2>
+      </div>
+      <div class="dashboard">
+        <aside class="sidebar">
+          <div class="side-title">Ravi Kumar</div>
+          <a class="active">Overview</a>
+          <a>Factors</a>
+          <a>Improve</a>
+          <a>Human Review</a>
+          <a>Privacy</a>
+        </aside>
+        <div class="dash-main">
+          <div class="dash-top">
+            <div>
+              <p class="muted">Application ID: LON-2026-1045</p>
+              <h3>Personal Loan Application</h3>
+            </div>
+            <span class="pill warn">Under Review</span>
+          </div>
+          <div class="dash-grid">
+            <div class="dash-card decision">
+              <h4>AI Decision Summary</h4>
+              <p>Your application is under review because your existing EMI is high compared to your monthly income. Your payment history is good, but repayment capacity needs verification.</p>
+            </div>
+            <div class="dash-card">
+              <h4>Trust Timeline</h4>
+              <ol class="timeline">
+                <li>Application Submitted</li>
+                <li>Documents Checked</li>
+                <li>AI Risk Review</li>
+                <li>Human Review Available</li>
+              </ol>
+            </div>
+            <div class="dash-card span-2">
+              <h4>Factors Influencing Decision</h4>
+              <div class="factor"><span>Credit Score</span><div><b style="width:68%"></b></div><em>Medium</em></div>
+              <div class="factor"><span>Monthly Income</span><div><b style="width:82%"></b></div><em>Positive</em></div>
+              <div class="factor"><span>Existing EMI</span><div><b style="width:45%"></b></div><em>Needs Attention</em></div>
+              <div class="factor"><span>Fraud Risk</span><div><b style="width:90%"></b></div><em>Low</em></div>
+            </div>
+            <div class="dash-card">
+              <h4>Improve My Chances</h4>
+              <ul>
+                <li>Reduce existing EMI burden</li>
+                <li>Submit latest income proof</li>
+                <li>Keep EMI payments on time</li>
+              </ul>
+            </div>
+            <div class="dash-card">
+              <h4>Fairness Guardrail</h4>
+              <p>Decision is based on financial data only. Sensitive personal factors are not used.</p>
+              <button>Request Human Review</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-title">
+        <p class="tag">Innovative Features</p>
+        <h2>Built for trust, clarity, and ethical AI</h2>
+      </div>
+      <div class="feature-grid">
+        <div><strong>AI Decision Receipt</strong><p>Shows decision, reason, positive factor, risk factor, and next step.</p></div>
+        <div><strong>Reason Cards</strong><p>Explains credit score, income, EMI, payment history, and fraud risk.</p></div>
+        <div><strong>Improve My Chances</strong><p>Gives practical steps customers can follow.</p></div>
+        <div><strong>Human Review Button</strong><p>Allows customers to request manual review.</p></div>
+        <div><strong>Fairness Guardrail</strong><p>Shows that sensitive personal factors are not used.</p></div>
+        <div><strong>Trust Timeline</strong><p>Tracks the application journey in simple steps.</p></div>
+      </div>
+    </section>
+
+    <section id="modules" class="section grid-2">
+      <div>
+        <p class="tag">Modules</p>
+        <h2>Complete no-code dashboard structure</h2>
+        <p>The prototype is designed as a customer-friendly interface that can later be connected with real banking data using Python or APIs.</p>
+      </div>
+      <div class="modules">
+        <span>Customer Profile</span>
+        <span>AI Decision Summary</span>
+        <span>Factor Explanation</span>
+        <span>Improvement Tips</span>
+        <span>Fairness & Privacy</span>
+        <span>Human Review</span>
+      </div>
+    </section>
+
+    <section id="documents" class="section docs">
+      <div class="section-title">
+        <p class="tag">Submission Documents</p>
+        <h2>Open all project files</h2>
+      </div>
+      <div class="doc-grid">
+        <a href="assets/one-page-pitch.pdf" target="_blank">One-Page Pitch</a>
+        <a href="assets/solution-blueprint.pdf" target="_blank">Solution Blueprint</a>
+        <a href="assets/prototype.pdf" target="_blank">Prototype PDF</a>
+        <a href="assets/pitch-document.pdf" target="_blank">Pitch Document</a>
+        <a href="assets/ui-ux-document.pdf" target="_blank">UI/UX Document</a>
+        <a href="assets/data-structure.pdf" target="_blank">Data Structure PDF</a>
+        <a href="assets/data-structure.xlsx" download>Data Structure Excel</a>
+      </div>
+    </section>
+
+    <section class="section pitch-box">
+      <p class="tag">Elevator Pitch</p>
+      <h2>FinTrust Lens</h2>
+      <p>FinTrust Lens is a no-code AI transparency dashboard that helps banking customers understand AI-based decisions such as loan approval, credit scoring, and fraud detection. It explains decisions in simple language, shows the key financial factors, provides improvement tips, and offers a human review option. The goal is to make AI decisions more transparent, ethical, and trustworthy for every customer.</p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>FinTrust Lens</strong> · DS2S Hackathon · Vishal Kumar · IGNOU
+  </footer>
+</body>
+</html>
